@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luiz Gustavo — Portfólio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <!-- NAV -->
+  <nav class="top-nav">
+    <div class="nav-wrap">
+      <div class="nav-left">
+        <div class="brand">Luiz <span>Gustavo</span></div>
+      </div>
+      <ul class="nav-right">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#socials">Social</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <p class="intro small" id="intro-small">My name is</p>
+        <h1 id="hero-name">Luiz Gustavo</h1>
+        <p class="subtitle" id="hero-sub">Full Stack Developer | Tech Enthusiast</p>
+
+        <div class="hero-cta">
+          <a id="download-cv" href="curriculo/curriculo.pdf" class="btn primary">curriculo</a>
+          <a id="linkedin-btn" href="https://www.linkedin.com/in/luizgustavonobre?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="btn outline">Connect on LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="typing-box">
+          <div id="typing-text" class="typing-text" aria-live="polite"></div>
+          <div class="lang-controls">
+            <button onclick="setLanguage('pt')" class="lang-btn">PT</button>
+            <button onclick="setLanguage('en')" class="lang-btn">EN</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CAREER (two column) -->
+  <section id="career" class="section career">
+    <div class="container two-col">
+      <div class="left-col reveal">
+        <h2 id="career-title">Career</h2>
+        <p class="lead" id="career-lead">Full Stack Developer &amp; Tech Lead</p>
+
+        <h3 id="overview-title">Career Overview</h3>
+        <p id="career-text">
+          Full Stack Developer and Tech Lead with experience in building, architecting and maintaining web applications. Currently focused on learning and shipping high quality projects.
+        </p>
+
+        <div class="chips">
+          <span>JavaScript</span>
+          <span>TypeScript</span>
+          <span>Node.js</span>
+          <span>Python</span>
+          <span>C</span>
+          <span>React</span>
+          <span>Html</span>
+          <span>Css</span>
+          <span>Gçithub</span>
+          <span>Help Hesk</span>
+          <span>SQL</span>
+
+
+        </div>
+      </div>
+
+      <div class="right-col reveal">
+        <div class="experience-card">
+          <h4>Experiences</h4>
+          <div class="exp-item">
+            <strong>ITAU UNIBANCO - jovem aprendiz</strong>
+            <small>(ATUAL)</small>
+            <p></p>
+          </div>
+
+          <div class="exp-item">
+            <strong>NEW ERA BRASIL - Auxiliar de Expedição</strong>
+            <small>(2024 - 2025)</small>
+            <p></p>
+          </div>
+          <div class="exp-item">
+            <strong>NEW ERA BRASIL - Jovem aprendiz</strong>
+            <small>(2024 - 2024)</small>
+            <p></p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIALS SECTION -->
+  <section id="socials" class="section socials">
+    <div class="container reveal">
+      <h2>Social Media</h2>
+      <p class="muted">Find me on social networks and follow my work</p>
+
+      <div class="cards social-cards">
+        <a class="card-link" href="https://github.com/LGustavo-dev" id="card-github">
+          <div class="card-left">GitHub</div>
+          <div class="card-right">My projects and code</div>
+        </a>
+        <a class="card-link active" href="https://www.linkedin.com/in/luizgustavonobre?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" id="card-linkedin">
+          <div class="card-left">LinkedIn</div>
+          <div class="card-right">Career and networking</div>
+        </a>
+       <a class="card-link" href="https://www.instagram.com/_lz.gustav_?igsh=MWFnMnRocWdheXAzbA%3D%3D&utm_source=qr" id="card-yt">
+          <div class="card-left">instagram</div>
+          <div class="card-right"></div>
+          </a>
+      </div>
+
+
+    </div>
+  </section>
+  <footer>
+    <div class="container">
+      <p>© 2025 Luiz Gustavo. Full Stack Developer &amp; Tech Lead</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

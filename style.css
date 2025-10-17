@@ -1,0 +1,416 @@
+/* ==============================
+   🎨 ROOT VARIABLES
+================================= */
+:root {
+  --bg: #07070b;
+  --panel: #0f1724;
+  --accent: #7b3cff;
+  --muted: #9aa4b2;
+  --glass: rgba(255, 255, 255, 0.04);
+  --glass-2: rgba(255, 255, 255, 0.02);
+}
+
+/* ==============================
+   🧱 BASE
+================================= */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #05050b 0%, #0b0b10 60%);
+  color: #e6eef6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* ==============================
+   📦 CONTAINER
+================================= */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ==============================
+   🧭 TOP NAVIGATION
+================================= */
+.top-nav {
+  position: fixed;
+  top: 18px;
+  left: 0;
+  right: 0;
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 10px 22px;
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.02));
+}
+
+.brand {
+  font-weight: 700;
+  color: #fff;
+}
+
+.brand span {
+  color: var(--accent);
+}
+
+.nav-right {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-right a {
+  display: inline-block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-right a.active,
+.nav-right a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.02);
+  box-shadow: 0 6px 18px rgba(123, 60, 255, 0.08);
+}
+
+/* ==============================
+   🦸‍♂️ HERO SECTION
+================================= */
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 88vh;
+  padding-top: 30px;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: url("https://images.unsplash.com/photo-1602524817102-4d6e3b5a4cb9?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=3c2b1287a6a2a6b7c7b3f3c6e3b1a8a6")
+    center / cover no-repeat;
+  filter: brightness(0.45) contrast(0.95);
+}
+
+.hero-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 70px 0;
+}
+
+.hero-left {
+  flex: 1;
+  max-width: 720px;
+}
+
+.intro.small {
+  color: var(--muted);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+#hero-name {
+  font-size: 64px;
+  margin: 6px 0 10px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 0.95;
+  text-shadow: 0 6px 30px rgba(0, 0, 0, 0.6);
+}
+
+.subtitle {
+  color: #c7b7ff;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* --- CTA Buttons --- */
+.hero-cta {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, var(--accent), #5f3bff);
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(123, 60, 255, 0.18);
+}
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.06);
+  color: #fff;
+}
+
+/* --- Typing Box --- */
+.hero-right {
+  width: 380px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.typing-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 18px;
+  width: 100%;
+  min-height: 110px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(6px);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.015));
+}
+
+.typing-text {
+  align-self: flex-start;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.lang-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.lang-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  color: var(--muted);
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.lang-btn:hover {
+  color: #fff;
+  border-color: rgba(123, 60, 255, 0.6);
+  box-shadow: 0 8px 24px rgba(123, 60, 255, 0.08);
+}
+
+/* ==============================
+   💼 CAREER SECTION
+================================= */
+.section {
+  padding: 100px 0;
+}
+
+.two-col {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.left-col {
+  flex: 1;
+}
+
+.right-col {
+  flex: 0 0 420px;
+}
+
+.left-col h2 {
+  font-size: 40px;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.lead {
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+#overview-title {
+  font-size: 22px;
+  color: #fff;
+  margin-top: 18px;
+}
+
+#career-text {
+  color: var(--muted);
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+/* --- Chips --- */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.chips span {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(123, 60, 255, 0.08);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+  color: #dcd6ff;
+  font-weight: 600;
+}
+
+/* --- Experience Card --- */
+.experience-card {
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35), rgba(255, 255, 255, 0.02));
+}
+
+.experience-card h4 {
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.exp-item {
+  padding: 12px 0;
+  border-top: 1px dashed rgba(255, 255, 255, 0.03);
+}
+
+.exp-item strong {
+  display: block;
+  color: #fff;
+}
+
+.exp-item small {
+  display: block;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* ==============================
+   🌐 SOCIALS
+================================= */
+.socials h2 {
+  font-size: 36px;
+  color: var(--accent);
+}
+
+.social-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.card-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 220px;
+  padding: 13px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(190deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  transition: all 0.3s ease;
+   border-color: rgba(123, 60, 255, 0.4);
+}
+
+.card-link.active {
+  box-shadow: 0 20px 60px rgba(123, 60, 255, 0.12);
+}
+
+
+/* ==============================
+   ⚓ FOOTER
+================================= */
+footer {
+  padding: 2px 0;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+/* ==============================
+   📱 RESPONSIVE
+================================= */
+@media (max-width: 960px) {
+  .two-col {
+    flex-direction: column;
+  }
+
+  .right-col {
+    width: 100%;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+  }
+
+  #hero-name {
+    font-size: 44px;
+  }
+
+  .hero-right {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ==============================
+   ✨ ANIMATIONS & POLISH
+================================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: all 700ms cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: none;
+}
+
+.muted {
+  color: var(--muted);
+  margin-bottom: 12px;
+}
